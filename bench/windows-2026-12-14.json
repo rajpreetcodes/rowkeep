@@ -1,0 +1,205 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "rust_sha256": "2b8315f9689a520f4c87629cc8df551935bd6d4a5b44b4f2e974df9bd5661d5e",
+  "cases": [
+    {
+      "data_rows": 10000,
+      "kept": 5000,
+      "source_bytes": 505588,
+      "input_sha256": "efe576b735de82e3988ad0cb9329b8f71d7c1c793dd7681f2091816fd7f82862",
+      "output_sha256": "910c7e741520c685508a4f4509dc68d9d6e90aec1ada57ec4abfc24810d37a5f",
+      "excel": [
+        {
+          "ns": 335414000,
+          "peak_bytes": 157573120,
+          "exe_bytes": 81666288,
+          "build": "20625.0"
+        },
+        {
+          "ns": 293994400,
+          "peak_bytes": 159490048,
+          "exe_bytes": 81666288,
+          "build": "20625.0"
+        },
+        {
+          "ns": 316592500,
+          "peak_bytes": 157503488,
+          "exe_bytes": 81666288,
+          "build": "20625.0"
+        },
+        {
+          "ns": 378024700,
+          "peak_bytes": 159420416,
+          "exe_bytes": 81666288,
+          "build": "20625.0"
+        },
+        {
+          "ns": 413081700,
+          "peak_bytes": 158048256,
+          "exe_bytes": 81666288,
+          "build": "20625.0"
+        }
+      ],
+      "rust": [
+        {
+          "ns": 17396200,
+          "peak_bytes": 5554176,
+          "exe_bytes": 248832
+        },
+        {
+          "ns": 18484200,
+          "peak_bytes": 5476352,
+          "exe_bytes": 248832
+        },
+        {
+          "ns": 15625000,
+          "peak_bytes": 5468160,
+          "exe_bytes": 248832
+        },
+        {
+          "ns": 33978700,
+          "peak_bytes": 5578752,
+          "exe_bytes": 248832
+        },
+        {
+          "ns": 32328400,
+          "peak_bytes": 5697536,
+          "exe_bytes": 248832
+        }
+      ]
+    },
+    {
+      "data_rows": 100000,
+      "kept": 90000,
+      "source_bytes": 5155658,
+      "input_sha256": "b5324cfedca542e7891bbe414713bb634d10d0128d2418ba366cb8b74d4d678d",
+      "output_sha256": "3910f125989876a67083b124701fff2c5ab1dc5bcf7b7f82d52063d65cabcea9",
+      "excel": [
+        {
+          "ns": 1888902400,
+          "peak_bytes": 175730688,
+          "exe_bytes": 81666288,
+          "build": "20625.0"
+        },
+        {
+          "ns": 2650993700,
+          "peak_bytes": 177070080,
+          "exe_bytes": 81666288,
+          "build": "20625.0"
+        },
+        {
+          "ns": 1292317600,
+          "peak_bytes": 175599616,
+          "exe_bytes": 81666288,
+          "build": "20625.0"
+        },
+        {
+          "ns": 1343446900,
+          "peak_bytes": 180101120,
+          "exe_bytes": 81666288,
+          "build": "20625.0"
+        },
+        {
+          "ns": 1264090300,
+          "peak_bytes": 177295360,
+          "exe_bytes": 81666288,
+          "build": "20625.0"
+        }
+      ],
+      "rust": [
+        {
+          "ns": 61380300,
+          "peak_bytes": 11857920,
+          "exe_bytes": 248832
+        },
+        {
+          "ns": 77936700,
+          "peak_bytes": 11853824,
+          "exe_bytes": 248832
+        },
+        {
+          "ns": 81431800,
+          "peak_bytes": 11853824,
+          "exe_bytes": 248832
+        },
+        {
+          "ns": 68755000,
+          "peak_bytes": 11849728,
+          "exe_bytes": 248832
+        },
+        {
+          "ns": 65947700,
+          "peak_bytes": 11857920,
+          "exe_bytes": 248832
+        }
+      ]
+    },
+    {
+      "data_rows": 500000,
+      "kept": 100000,
+      "source_bytes": 26222638,
+      "input_sha256": "106bf6f1d519640723d7ce8cf44731f910810934e9d8702c1bda30f4dcd2dd68",
+      "output_sha256": "8e14124c0cb22dae86c47bc8d21f337136481ad99b69fb0fad36195e1121d5da",
+      "excel": [
+        {
+          "ns": 9622187200,
+          "peak_bytes": 242282496,
+          "exe_bytes": 81666288,
+          "build": "20625.0"
+        },
+        {
+          "ns": 6101315200,
+          "peak_bytes": 254889984,
+          "exe_bytes": 81666288,
+          "build": "20625.0"
+        },
+        {
+          "ns": 7527681200,
+          "peak_bytes": 246648832,
+          "exe_bytes": 81666288,
+          "build": "20625.0"
+        },
+        {
+          "ns": 6655860200,
+          "peak_bytes": 250634240,
+          "exe_bytes": 81666288,
+          "build": "20625.0"
+        },
+        {
+          "ns": 5881960700,
+          "peak_bytes": 250232832,
+          "exe_bytes": 81666288,
+          "build": "20625.0"
+        }
+      ],
+      "rust": [
+        {
+          "ns": 179030200,
+          "peak_bytes": 11849728,
+          "exe_bytes": 248832
+        },
+        {
+          "ns": 229441700,
+          "peak_bytes": 11857920,
+          "exe_bytes": 248832
+        },
+        {
+          "ns": 202482300,
+          "peak_bytes": 11866112,
+          "exe_bytes": 248832
+        },
+        {
+          "ns": 184968200,
+          "peak_bytes": 11845632,
+          "exe_bytes": 248832
+        },
+        {
+          "ns": 181989700,
+          "peak_bytes": 11849728,
+          "exe_bytes": 248832
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[package]
+name = "rowkeep"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+calamine = "0.40.0"
+csv = "1.4.0"
+quick-xml = "0.42.0"
+rust_xlsxwriter = { version = "0.106.0", features = ["constant_memory"] }
+tempfile = "3.27.0"
+zip = { version = "9.9.0", default-features = false, features = ["deflate"] }
